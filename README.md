@@ -20,10 +20,11 @@
 | **Linux&nbsp;&&nbsp;Systems** | [![Hands-on Linux Commands & Shell Scripting](https://img.shields.io/badge/IBM-Linux_Commands_%26_Shell_Scripting-052FAD?style=flat-square&logo=coursera&logoColor=white)](https://www.coursera.org/account/accomplishments/verify/LDIE3DZKWLW6) |
 | **Cloud&nbsp;&&nbsp;Microservices** | [![Microservices & Serverless Development](https://img.shields.io/badge/IBM-Microservices_%26_Serverless_Development-052FAD?style=flat-square&logo=coursera&logoColor=white)](https://www.coursera.org/account/accomplishments/verify/JCFB3CZEI01B) |
 | **AI&nbsp;&&nbsp;Application&nbsp;Development** | [![Developing AI Applications with Python & Flask](https://img.shields.io/badge/IBM-Developing_AI_Applications_w%2F_Python_%26_Flask-052FAD?style=flat-square&logo=coursera&logoColor=white)](https://www.coursera.org/account/accomplishments/verify/NQEI417300EG) |
+| **Testing&nbsp;&&nbsp;Automation** | [![Introduction to Test and Behavior Driven Development](https://img.shields.io/badge/IBM-Test_%26_Behavior_Driven_Development-052FAD?style=flat-square&logo=coursera&logoColor=white)](https://www.coursera.org/account/accomplishments/verify/CEA6CQL6VV5I) |
 | **Version&nbsp;Control&nbsp;&&nbsp;CI/CD** | [![Git and GitHub](https://img.shields.io/badge/IBM-Git_and_GitHub-052FAD?style=flat-square&logo=coursera&logoColor=white)](https://www.coursera.org/account/accomplishments/records/F2QQFY1YK4Z8) |
 | **DevOps&nbsp;Fundamentals** | [![Introduction to DevOps](https://img.shields.io/badge/IBM-Introduction_to_DevOps-052FAD?style=flat-square&logo=coursera&logoColor=white)](https://www.coursera.org/account/accomplishments/records/1UXJIY3BSKAE) |
 | **Cloud&nbsp;Fundamentals** | [![Introduction to Cloud Computing](https://img.shields.io/badge/IBM-Introduction_to_Cloud_Computing-052FAD?style=flat-square&logo=coursera&logoColor=white)](https://www.coursera.org/account/accomplishments/records/2SCCE7ESUSJC) |
 
-[![Check Out My Resume](https://img.shields.io/badge/Check_Out_My_Resume-PDF-red?style=for-the-badge)](https://github.com/carloooseee/carloooseee/blob/main/Laran_Resume-AUG2026.pdf)
+[![Check Out My Resume](https://img.shields.io/badge/Check_Out_My_Resume-PDF-red?style=for-the-badge)](https://github.com/carloooseee/carloooseee/blob/main/LARAN_NOV-Resume.pdf)
 
 </div>
