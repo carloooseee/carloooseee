@@ -1,10 +1,10 @@
-# 📜 Certifications & Verified Credentials
+# 📜 Verified Professional Certificates
 
 | Category | Credential Badge | Verification |
 | :--- | :--- | :---: |
 | **DevOps & Software Engineering** | [![IBM DevOps and Software Engineering](https://img.shields.io/badge/IBM-DevOps_and_Software_Engineering-052FAD?style=flat-square&logo=coursera&logoColor=white)](https://coursera.org/verify/professional-cert/2FFXD6GS9WND) | [Verify](https://coursera.org/verify/professional-cert/2FFXD6GS9WND) |
 | **Applied DevOps Engineering** | [![IBM Applied DevOps Engineering](https://img.shields.io/badge/IBM-Applied_DevOps_Engineering-052FAD?style=flat-square&logo=coursera&logoColor=white)](https://coursera.org/verify/professional-cert/6DKNE2K3KPJJ) | [Verify](https://coursera.org/verify/professional-cert/6DKNE2K3KPJJ) |
-| **Enterprise DevOps (AZ-400)** | [![Microsoft DevOps Engineering AZ-400](https://img.shields.io/badge/Microsoft-DevOps_Engineering_AZ--400-0078D4?style=flat-square&logo=coursera&logoColor=white)](https://coursera.org/verify/professional-cert/N3DZTNZPVQV2) | [Verify](https://coursera.org/verify/professional-cert/N3DZTNZPVQV2) |
+| **Enterprise DevOps (AZ-400)** | [![Microsoft DevOps Engineering AZ-400](https://img.shields.io/badge/Microsoft-DevOps_Engineering_AZ--400-107C10?style=flat-square&logo=coursera&logoColor=white)](https://coursera.org/verify/professional-cert/N3DZTNZPVQV2) | [Verify](https://coursera.org/verify/professional-cert/N3DZTNZPVQV2) |
 | **DevOps, Cloud & Agile** | [![IBM DevOps, Cloud, and Agile Foundations](https://img.shields.io/badge/IBM-DevOps%2C_Cloud%2C_and_Agile_Foundations-052FAD?style=flat-square&logo=coursera&logoColor=white)](https://coursera.org/verify/specialization/Y0N24328UE9L) | [Verify](https://coursera.org/verify/specialization/Y0N24328UE9L) |
 
 ---
